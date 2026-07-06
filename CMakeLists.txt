@@ -8,5 +8,4 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # --- PARCIAL 1 ---
-add_executable(1_ACT1 "Doble_Cuadruple_de_un_Numero.cpp")
-
+add_executable(3_ACT1 MultiplicacionMatrices.cpp)
