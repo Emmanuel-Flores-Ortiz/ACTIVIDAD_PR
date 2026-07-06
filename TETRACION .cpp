@@ -2,7 +2,7 @@
 using namespace std;
 
 string x = "====================================\n";
-int b = 2, p = 3, b_1 = b;
+int b, p, b_1;
 
 int main ()
 {
@@ -10,6 +10,8 @@ int main ()
     cin >> b;
     cout << "INGRESE LA POTENCIA: ";
     cin >> p;
+
+    b_1 = b;
 
     for (int i = 1; i < p; i++)
     {
